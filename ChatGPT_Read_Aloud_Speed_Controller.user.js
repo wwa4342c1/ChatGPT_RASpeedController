@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         ChatGPT Read Aloud Speed Controller(isolated)
-// @namespace    Isolated.ReadAloudSpeed
+// @namespace    https://github.com/wwa4342c1
 // @version      1.1
 // @description  Lets the user control how fast gpt reads its replies.
 // @match        https://*.chatgpt.com/*
